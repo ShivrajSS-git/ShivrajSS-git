@@ -1,4 +1,28 @@
-## Hi there 👋
+# Hi, I’m Shivraj 👋
+
+I’m a third-year CSE (AI) student at Nutan Maharashtra Institute of Engineering and Technology 🎓.
+
+I’m passionate about Python, open-source development, and learning tools for data visualization and scientific computing.
+
+---
+
+## 🛠 Skills
+- Python (core)
+- Machine Learning basics
+- Prompt Engineering fundamentals
+
+---
+
+## 📚 Looking to contribute to:
+- Documentation improvements
+- Beginner-friendly tutorials
+- Scientific visualization tools
+- Open-source workflows
+
+---
+
+## 📫 Connect
+- GitHub: https://github.com/ShivrajSS-git
 
 <!--
 **ShivrajSS-git/ShivrajSS-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
